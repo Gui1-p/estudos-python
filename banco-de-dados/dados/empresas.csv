@@ -1,0 +1,19 @@
+id,nome,cidade,mesorregiao,porte,ano_fundacao,qtd_robos,estagio
+1,Metalúrgica Vale do Itapocu Fictícia,Jaraguá do Sul,Norte Catarinense,Grande,1987,42,Consolidado
+2,Autopeças Norte Catarinense Exemplo,Joinville,Norte Catarinense,Grande,1995,28,Em expansão
+3,Cooperativa Agro Oeste Fictícia,Chapecó,Oeste Catarinense,Grande,1969,12,Em expansão
+4,Frigorífico Serra Verde Exemplo,Concórdia,Oeste Catarinense,Grande,1978,18,Consolidado
+5,TransLog Porto Imaginário,Itajaí,Vale do Itajaí,Média,2005,9,Piloto
+6,Clínica Robótica Ilha Fictícia,Florianópolis,Grande Florianópolis,Média,2012,3,Piloto
+7,Hospital Planalto Exemplo,Lages,Serrana,Grande,1958,2,Em expansão
+8,Construtora Sul Inventada,Criciúma,Sul Catarinense,Média,2001,0,Não iniciado
+9,Energia Costa Fictícia,Tubarão,Sul Catarinense,Grande,1990,5,Piloto
+10,Escola Técnica Robô Exemplo,Blumenau,Vale do Itajaí,Pequena,2010,15,Consolidado
+11,Vigilância Alfa Inventada,São José,Grande Florianópolis,Média,2008,6,Em expansão
+12,Serviços Têxteis Vale Fictício,Blumenau,Vale do Itajaí,Média,1983,4,Piloto
+13,Móveis Planalto Norte Exemplo,São Bento do Sul,Norte Catarinense,Média,1975,7,Em expansão
+14,Cerâmica Extremo Sul Fictícia,Araranguá,Sul Catarinense,Pequena,1999,0,Não iniciado
+15,Startup Drones Ilha Exemplo,Florianópolis,Grande Florianópolis,Micro,2018,20,Consolidado
+16,Laboratório Educa Oeste Fictício,Chapecó,Oeste Catarinense,Micro,2020,4,Piloto
+17,Distribuidora Alto Vale Inventada,Rio do Sul,Vale do Itajaí,,,,
+18,Madeireira Meio-Oeste Fictícia,Caçador,Oeste Catarinense,Média,1992,3,Piloto
